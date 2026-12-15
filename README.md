@@ -1,9 +1,4 @@
-# 🛵 Rapido Ride-Demand Analysis & OLS Regression
-
-![Python](https://shields.io)
-![Databricks](https://shields.io)
-![PySpark](https://shields.io)
-![Statsmodels](https://shields.io)
+# 🛵 Rapido Ride-Demand Analysis & OLS Regression.
 
 An end-to-end **Exploratory Data Analysis (EDA)** and **Ordinary Least Squares (OLS) regression** project focused on understanding hourly Rapido ride demand across **Hyderabad**. This analysis investigates how ride volume responds to time patterns, local holidays, weather, traffic congestion, city events, driver supply, and historical demand trends.
 
