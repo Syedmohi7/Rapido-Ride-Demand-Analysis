@@ -108,39 +108,6 @@ Ranked by absolute standardized OLS coefficient magnitude, the strongest predict
 
 ---
 
-## 📁 Repository Structure
-
-```text
-rapido-ride-demand-ols/
-│
-├── 📄 README.md
-├── 📓 notebooks/
-│   ├── 01_rapido_eda.html
-│   ├── 02_ols_regression.html
-│   ├── 03_ols_final_iteration.html
-│   └── 04_standardized_ols.html
-│
-├── 📂 data/
-│   └── README.md
-│
-└── 📈 results/
-    └── OLS_REGRESSION.csv
-```
-*(Ensure exported HTML notebooks are renamed to match the layout above, and never commit proprietary or restricted datasets.)*
-
----
-
-## 🚀 How to Reproduce
-
-1. **Environment:** Open the notebooks inside a Databricks workspace with read access to `workspace.rapido` tables.
-2. **Dependencies:** Verify that `pyspark`, `pandas`, `numpy`, `statsmodels`, `scikit-learn`, `matplotlib`, and `seaborn` are installed.
-3. **Execution Order:**
-   * Run `01_rapido_eda` to inspect data distributions and quality.
-   * Run `02_ols_regression` followed by `03_ols_final_iteration` for baseline and final model diagnostics.
-   * Run `04_standardized_ols` to inspect scaled predictor magnitudes.
-
----
-
 ## 💡 Key Takeaway
 
 This project pairs thorough exploratory analysis with interpretable statistical modeling to decode hourly ride demand across Hyderabad. Achieving a test **$R^2$ of ~0.913**, the workflow highlights how recent demand momentum and real-time driver supply dynamics drive zone-level ride volume.
